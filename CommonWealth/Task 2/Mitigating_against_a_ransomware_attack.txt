@@ -1,0 +1,53 @@
+How to mitigate a ransomware attack
+1. Isolate the Infected System
+	To contain the infection and prevent the ransomware from spreading, infected systems must be removed from the network as soon as possible. You should also consider closing off wireless connections via Wi-Fi, Bluetooth and near-field communication (NFC). If you act swiftly, you may be able to contain the attack and minimize damage
+2. Secure backups
+	While backups play a crucial role in remediation, it’s important to remember that they are not immune to ransomware. To thwart recovery efforts, many modern ransomware strains will specifically target a company’s backups and try to encrypt, override or delete them.
+	In the event of a ransomware incident, organizations must secure their backups by disconnecting backup storage from the network or locking down access to backup systems until the infection is resolved.
+3. Disable Maintenance tasks
+	Organizations should immediately disable automated maintenance tasks such as temporary file removal and log rotation on affected systems, as these tasks can interfere with files that may be useful for investigators and forensics teams.
+	For example, file logs may contain valuable clues regarding the initial point of infection, while some poorly programmed ransomware variants may store important information (such as encryption keys) inside temporary files.
+4. Create Backups of the infected system
+	Organizations should create backups or images of the infected systems after isolating them from the network.
+	There are two main reasons for doing so:
+	1. Prevent data loss
+		Some ransomware decryptors contain bugs that can damage data. For instance, the decryptor of a prolific ransomware family known as Ryuk was known to truncate files, effectively cutting off one byte of each file during the decryption process. While this didn’t cause major issues for some file formats, other file types – like virtual hard disk files formats such as VHD/VHDX as well as a lot of Oracle and MySQL database files – store important information in the last byte and were at risk of being corrupted after decryption.
+		Having a backup of infected systems ensures data integrity. If something goes wrong during the decryption process, victims can restore their systems and try to repeat the decryption, or contact a ransomware recovery specialist for a reliable, custom-built decryption solution.
+	2. Free decryption may be possible in the future
+		If the encrypted data is not critical to an organization’s operations and does not need to be urgently recovered, it should be backed up and stored securely as there’s a chance that it may be able to be decrypted in the future.
+		There have been instances of law enforcement agencies apprehending ransomware authors and C&C servers being found, which resulted in the release of decryption keys and allowed victims to recover their data for free. In addition, a number of ransomware groups – including Shade, TeslaCrypt and CrySis, among others – have willingly released decryption keys after shutting down their operations.
+5. Quarantice the infected system
+	Victims should never outright remove, delete, reformat or reimage infected systems unless specifically instructed to by a ransomware recovery specialist. Instead, the malware should be quarantined, which allows investigators to analyze the infection and identify the exact strain of ransomware responsible for encrypting files. Removing the entire infection makes it extremely difficult for recovery teams to find the specific ransomware sample involved in the attack.
+	If the malware is still running, memory dumps should be made prior to quarantine to create a full record of any malicious processes that are running. The memory dump may contain the key material that was used to encrypt the files, which can potentially be extracted and used to help victims decrypt files without paying the ransom.
+6. Identify and investigate patient zero
+	Identifying patient zero (i.e. the source of the infection) is crucial for understanding how attackers gained access to the system, what other actions they took while they were on the network and the extent of the infection. Detecting the source of the infection is useful for not only resolving the current incident, but can also help organizations address vulnerabilities and reduce the risk of future compromise.
+	Look for alerts from anti-malware tools, intrusion detection and any active monitoring you have in place. Search for reports of suspicious emails or ransomware resulting from web browsing. It’s also prudent to ask people directly, as incidents like this can go unreported. Be vigilant for suspicious traffic and any increase in file renames on local and network file shares.
+7.  Assess the scale of the infection.
+	You need to know how far the infection has spread and catalog all the infected systems. Your search should expand across all shared drives and folders, network storage devices, external hard drives and USB storage, including USB sticks, phones, cameras and anything else that might harbor suspect files. You also need to check your cloud-based storage services. It’s necessary to map the infection before you can effectively deal with it and ensure it doesn’t get the chance to spread further.
+8. Identify the ransomware strain / Classify the ransomware
+	Organizations can use free services such as Emsisoft’s online ransomware identification tool or ID Ransomware to determine which strain of ransomware they have been impacted by.
+	These tools allow users to upload a ransom note, a sample encrypted file and the attacker’s contact information, and analyze the data to identify which ransomware strain has impacted the user’s files. It also directs the user to a free decryption tool if one is available.
+
+How to remediate a against a Phishing & malware attack
+Begin documenting the investigation. 
+Prioritise handling the incident based on factors such as functional impact, information impact and recoverability effort. 
+Advise users to change and strengthen all logins, passwords and security questions.
+
+How to contain, resolve and recover from this incident?
+Identify and mitigate all exploited vulnerabilities. 
+Attempt to remove malware from all hosts affected. 
+Return affected systems to an operationally ready state. 
+Confirm that the affected systems are functioning normally. 
+Stay alert and continue to monitor for any similar future activity. 
+
+Post-incident Activities
+Follow-up report detailing everything that occurred. 
+Hold a lesson-learnt meeting. 
+Educate: Create a cyber awareness program for employees. Such programs help employees identify future phishing emails.
+
+
+
+
+
+
+

@@ -1,0 +1,21 @@
+What kind of attack has happened and why do you think so?
+	This is a combination of a phishing attack and a malware attack. They received an email claiming to be from the HR asking them to input their credentials and update their timesheets. It also created a sense of urgency by hinting that updating it can ensure that no issues occurs when processing their salary. This is a technique frequently employed by threat actors. After inputting their credentials, a download occurred installing a malware that now prevented them from opening file-shares and word documents.
+As a cyber security analyst, what are the next steps to take? List all that apply
+Isolate the infected systems immediately.
+Secure backups
+If any maintenance tasks are running, they should be disabled immediately
+Secure backups of the infected systems
+Quarantine the infected system
+Identify the source of the infection
+Assess the scale of the infection
+
+3. How would you contain, resolve and recover from this incident? 
+Isolating the infected system
+Assessing the damage
+Identify the attack source and research on possible solutions
+Make sure to secure backups
+Reformat the system with the backup
+
+4. What activities should be performed post-incident?
+Security awareness training for all employees
+Periodical testing to ensure understanding
